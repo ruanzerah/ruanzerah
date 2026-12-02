@@ -5,8 +5,8 @@
 </h1>
 
 <div align="center">
-<h2>currently learning these skills</h2>
+<h2>Currently doing some stuff...</h2>
 </div>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=go,python,git,postgresql" /><br>
+    <img src="https://skillicons.dev/icons?i=rust,python,git,postgresql" /><br>
 </div>
